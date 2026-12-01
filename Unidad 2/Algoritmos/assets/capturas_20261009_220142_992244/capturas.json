@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "creado": "2026-10-09T22:01:42",
+  "origen": 1,
+  "destino": 66,
+  "completo": false,
+  "secciones": [
+    {
+      "nombre": "Dijkstra",
+      "carpeta": "01_dijkstra",
+      "origen": 1,
+      "destino": 66,
+      "total_pasos": 95,
+      "guardadas": 36,
+      "completo": false,
+      "incluye_matrices": false
+    }
+  ],
+  "cancelado": true
+}

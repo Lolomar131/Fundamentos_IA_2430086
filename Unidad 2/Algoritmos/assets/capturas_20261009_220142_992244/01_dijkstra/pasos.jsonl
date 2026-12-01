@@ -1,0 +1,36 @@
+{"paso": 1, "imagen": "paso_00001.png", "texto": "Inicio: d(1) = 0; las demás distancias son ∞.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 2, "imagen": "paso_00002.png", "texto": "Fijar nodo 1: distancia mínima 0.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 3, "imagen": "paso_00003.png", "texto": "Examinar 1 → 7: 0 + 20 = 20. Mejora: inf → 20.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 4, "imagen": "paso_00004.png", "texto": "Examinar 1 → 10: 0 + 5 = 5. Mejora: inf → 5.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 5, "imagen": "paso_00005.png", "texto": "Examinar 1 → 12: 0 + 7 = 7. Mejora: inf → 7.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 6, "imagen": "paso_00006.png", "texto": "Examinar 1 → 8: 0 + 7 = 7. Mejora: inf → 7.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 7, "imagen": "paso_00007.png", "texto": "Examinar 1 → 15: 0 + 8 = 8. Mejora: inf → 8.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 8, "imagen": "paso_00008.png", "texto": "Examinar 1 → 0: 0 + 2 = 2. Mejora: inf → 2.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 9, "imagen": "paso_00009.png", "texto": "Examinar 1 → 2: 0 + 3 = 3. Mejora: inf → 3.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 10, "imagen": "paso_00010.png", "texto": "Examinar 1 → 23: 0 + 7 = 7. Mejora: inf → 7.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 11, "imagen": "paso_00011.png", "texto": "Fijar nodo 0: distancia mínima 2.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 12, "imagen": "paso_00012.png", "texto": "Examinar 0 → 15: 2 + 8 = 10. Sin mejora.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 13, "imagen": "paso_00013.png", "texto": "Examinar 0 → 44: 2 + 70 = 72. Mejora: inf → 72.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 14, "imagen": "paso_00014.png", "texto": "Fijar nodo 2: distancia mínima 3.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 15, "imagen": "paso_00015.png", "texto": "Examinar 2 → 3: 3 + 9 = 12. Mejora: inf → 12.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 16, "imagen": "paso_00016.png", "texto": "Examinar 2 → 69: 3 + 11 = 14. Mejora: inf → 14.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 17, "imagen": "paso_00017.png", "texto": "Examinar 2 → 17: 3 + 5 = 8. Mejora: inf → 8.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 18, "imagen": "paso_00018.png", "texto": "Examinar 2 → 23: 3 + 3 = 6. Mejora: 7 → 6.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 19, "imagen": "paso_00019.png", "texto": "Fijar nodo 10: distancia mínima 5.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 20, "imagen": "paso_00020.png", "texto": "Examinar 10 → 11: 5 + 7 = 12. Mejora: inf → 12.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 21, "imagen": "paso_00021.png", "texto": "Examinar 10 → 14: 5 + 9 = 14. Mejora: inf → 14.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 22, "imagen": "paso_00022.png", "texto": "Examinar 10 → 9: 5 + 3 = 8. Mejora: inf → 8.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 23, "imagen": "paso_00023.png", "texto": "Examinar 10 → 27: 5 + 9 = 14. Mejora: inf → 14.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 24, "imagen": "paso_00024.png", "texto": "Examinar 10 → 4: 5 + 6 = 11. Mejora: inf → 11.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 25, "imagen": "paso_00025.png", "texto": "Fijar nodo 23: distancia mínima 6.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 26, "imagen": "paso_00026.png", "texto": "Examinar 23 → 16: 6 + 11 = 17. Mejora: inf → 17.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 27, "imagen": "paso_00027.png", "texto": "Fijar nodo 8: distancia mínima 7.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 28, "imagen": "paso_00028.png", "texto": "Examinar 8 → 6: 7 + 4 = 11. Mejora: inf → 11.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 29, "imagen": "paso_00029.png", "texto": "Examinar 8 → 4: 7 + 15 = 22. Sin mejora.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 30, "imagen": "paso_00030.png", "texto": "Examinar 8 → 12: 7 + 9 = 16. Sin mejora.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 31, "imagen": "paso_00031.png", "texto": "Examinar 8 → 15: 7 + 2 = 9. Sin mejora.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 32, "imagen": "paso_00032.png", "texto": "Fijar nodo 12: distancia mínima 7.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 33, "imagen": "paso_00033.png", "texto": "Examinar 12 → 18: 7 + 4 = 11. Mejora: inf → 11.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 34, "imagen": "paso_00034.png", "texto": "Examinar 12 → 66: 7 + 7 = 14. Mejora: inf → 14.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 35, "imagen": "paso_00035.png", "texto": "Examinar 12 → 13: 7 + 9 = 16. Mejora: inf → 16.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}
+{"paso": 36, "imagen": "paso_00036.png", "texto": "Examinar 12 → 16: 7 + 16 = 23. Sin mejora.", "indices_floyd": [], "ronda": 0, "arco_bellman": null}

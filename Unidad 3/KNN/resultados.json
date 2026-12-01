@@ -1,0 +1,71 @@
+{
+  "n_total": 300,
+  "n_entrenamiento": 210,
+  "n_prueba": 90,
+  "k": 5,
+  "exactitud": 0.9111111111111111,
+  "matriz_confusion": [
+    [
+      28,
+      0,
+      2
+    ],
+    [
+      2,
+      27,
+      1
+    ],
+    [
+      2,
+      1,
+      27
+    ]
+  ],
+  "consulta": {
+    "id": 254,
+    "x": [
+      -1.6048389669962695,
+      -3.027496178667144
+    ],
+    "clase_real": 0,
+    "prediccion": 0,
+    "votos_clases_0_1_2": [
+      5,
+      0,
+      0
+    ]
+  },
+  "reporte": {
+    "0": {
+      "precision": 0.875,
+      "recall": 0.9333333333333333,
+      "f1-score": 0.9032258064516129,
+      "support": 30.0
+    },
+    "1": {
+      "precision": 0.9642857142857143,
+      "recall": 0.9,
+      "f1-score": 0.9310344827586207,
+      "support": 30.0
+    },
+    "2": {
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1-score": 0.9,
+      "support": 30.0
+    },
+    "accuracy": 0.9111111111111111,
+    "macro avg": {
+      "precision": 0.9130952380952381,
+      "recall": 0.9111111111111111,
+      "f1-score": 0.9114200964034112,
+      "support": 90.0
+    },
+    "weighted avg": {
+      "precision": 0.9130952380952381,
+      "recall": 0.9111111111111111,
+      "f1-score": 0.9114200964034112,
+      "support": 90.0
+    }
+  }
+}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explora el problema de las N reinas con una animación de backtracking y su vector de posiciones.">
+  <title>N Reinas | 2430086</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="solver.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header><a class="brand" href="./index.html"><span class="brand-icon" aria-hidden="true">♛</span> IA 2430086 <span class="muted">/ N REINAS</span></a><span class="tag">JOSE OSWALDO TIENDA MENDOZA</span></header>
+  <main>
+    <section class="intro"><p class="eyebrow">01 — OPTIMIZACIÓN COMBINATORIA</p><h1>Resuelve el desafío<br>de las N reinas.</h1><p>Coloca N reinas en un tablero de N × N sin que se ataquen.<br>Observa cómo el algoritmo prueba, descarta y vuelve a intentar.</p></section>
+    <div class="workspace">
+      <section class="board-panel" aria-labelledby="board-title">
+        <div class="panel-heading"><div><p class="eyebrow">EL PROBLEMA DE LAS N REINAS</p><h2 id="board-title">Tablero 8 × 8</h2></div><span id="badge" class="badge">Listo para explorar</span></div>
+        <div class="board-wrap"><div id="board" class="board" role="img" aria-label="Tablero vacío de 8 por 8"></div></div>
+        <div class="legend"><span><i class="dot placed"></i>Reina colocada</span><span><i class="dot trial"></i>Posición en prueba</span><span><i class="dot conflict"></i>Conflicto</span></div>
+        <p id="message" class="message" role="status" aria-live="polite">Todo comienza con la primera reina. Pulsa Iniciar o Paso.</p>
+      </section>
+      <aside class="controls" aria-label="Controles del algoritmo">
+        <section class="card"><p class="eyebrow">A TU MEDIDA</p><h2>Configura la búsqueda</h2><label for="size">Tamaño del tablero <strong id="size-label">8 × 8</strong></label><input id="size" type="range" min="1" max="14" value="8"><div class="range-labels"><span>1 reina</span><span>14 reinas</span></div><label for="speed">Velocidad <strong id="speed-label">Normal</strong></label><input id="speed" type="range" min="1" max="5" value="3"><div class="range-labels"><span>Más detalle</span><span>Más rápido</span></div><button id="play" class="primary">▶ Iniciar</button><div class="button-row"><button id="step">→ Paso</button><button id="reset">↺ Reiniciar</button></div><button id="finish" class="text-button">Encontrar solución directamente ↗</button></section>
+        <section class="card stats"><p class="eyebrow">DURANTE LA BÚSQUEDA</p><div><span>Reinas colocadas</span><strong id="queens">0 / 8</strong></div><div><span>Posiciones probadas</span><strong id="attempts">0</strong></div><div><span>Retrocesos</span><strong id="backs">0</strong></div></section>
+        <p class="small-note">Para N = 2 y N = 3 no existe solución. La búsqueda se detiene en la primera solución encontrada.</p>
+      </aside>
+    </div>
+    <section class="vector-panel"><div><p class="eyebrow">ASÍ SE REPRESENTA</p><h2>El vector de posiciones</h2><p>Cada casilla del vector es una <b>fila</b>; su valor indica la <b>columna</b> de la reina, numerada desde 1.</p></div><div><div id="vector" class="vector"></div><p class="vector-caption">— = fila sin reina · Los índices de las filas aparecen debajo.</p></div></section>
+    <section class="explanation"><article><span class="number">01</span><h3>Vector con repetición</h3><p>Un candidato es x = (x₁, …, xₙ), con xᵢ ∈ {1, …, N}. En ese espacio se permiten columnas repetidas: hay Nᴺ vectores posibles.</p></article><article><span class="number">02</span><h3>Filtrar los conflictos</h3><p>Una solución exige xᵢ ≠ xⱼ y |xᵢ − xⱼ| ≠ |i − j| para i ≠ j. Así ninguna pareja comparte columna o diagonal. Hay una reina por fila.</p></article><article><span class="number">03</span><h3>Volver para avanzar</h3><p>Backtracking coloca una reina por fila. Si una fila no ofrece una posición segura, retira la reina anterior y prueba la siguiente columna.</p></article></section>
+    <footer>Un problema de satisfacción de restricciones dentro de la optimización combinatoria. El objetivo aquí es encontrar una configuración válida.</footer>
+  </main>
+</body>
+</html>

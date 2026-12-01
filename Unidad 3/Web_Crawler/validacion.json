@@ -1,0 +1,18 @@
+{
+  "peliculas": 500,
+  "columnas": [
+    "titulo",
+    "resumen",
+    "generos"
+  ],
+  "campos_vacios": 0,
+  "urls_de_peliculas_unicas": 500,
+  "paginas_recorridas": 705,
+  "paginas_de_similares": 18,
+  "listados_por_genero": 175,
+  "generos_distintos": 35,
+  "fuente": "https://www.sensacine.com",
+  "semilla": "https://www.sensacine.com/peliculas/pelicula-39187/",
+  "fecha": "2026-11-06",
+  "pruebas": "Extracción con HTML real y recorrido simulado con ciclos, paginación, deduplicación y reanudación."
+}

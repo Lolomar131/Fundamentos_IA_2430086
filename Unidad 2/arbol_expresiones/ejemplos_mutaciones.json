@@ -1,0 +1,43 @@
+[
+  {
+    "type": "leaf",
+    "path": [
+      0,
+      1
+    ],
+    "before": "((x-2)/(sen(x)+3))",
+    "after": "((x-5.0)/(sen(x)+3))",
+    "description": "1 · Mutación de hojas · raíz → izq. → der. — Hoja 2 → 5.0. Se conserva la estructura.",
+    "before_height": 3,
+    "after_height": 3
+  },
+  {
+    "type": "operator",
+    "path": [
+      0
+    ],
+    "before": "((x-2)/(sen(x)+3))",
+    "after": "((x*2)/(sen(x)+3))",
+    "description": "2 · Operadores internos · raíz → izq. — Operador - → *, con 2 hijo(s). Se conservan sus ramas.",
+    "before_height": 3,
+    "after_height": 3
+  },
+  {
+    "type": "switch",
+    "path": [],
+    "before": "((x-2)/(sen(x)+3))",
+    "after": "((sen(x)+3)/(x-2))",
+    "description": "3 · Switching · raíz — Se intercambian los subárboles completos: izquierdo ↔ derecho. El operador permanece.",
+    "before_height": 3,
+    "after_height": 3
+  },
+  {
+    "type": "branch",
+    "path": [],
+    "before": "((x-2)/(sen(x)+3))",
+    "after": "exp(cos(cos(8)))",
+    "description": "4 · Rama aleatoria (incluye raíz) · raíz — Se reemplaza una rama de 8 nodo(s) por una nueva de 4; altura disponible 6. La rama elegida es la RAÍZ: se sustituye el árbol completo.",
+    "before_height": 3,
+    "after_height": 3
+  }
+]
